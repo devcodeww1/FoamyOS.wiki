@@ -10,7 +10,7 @@
 | **Creator** | devcodeww1 |
 | **Type** | Minimal Linux OS |
 | **Build system** | blue-build (recipe.yml) |
-| **Latest release** | 0.2 (Oct 31) |
+| **Latest release** | 0.2 (Oct 31 2026) |
 | **Repository** | [github.com/devcodeww1/FoamyOS](https://github.com/devcodeww1/FoamyOS) |
 
 ## Navigation
